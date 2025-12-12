@@ -22,11 +22,7 @@ export function SiteHeader() {
     <header className="bg-background sticky top-0 z-50 w-full">
       <div className="container-wrapper 3xl:fixed:px-0 px-6">
         <div className="3xl:fixed:container flex h-(--header-height) items-center **:data-[slot=separator]:!h-4">
-          <MobileNav
-            tree={pageTree}
-            items={siteConfig.navItems}
-            className="flex lg:hidden"
-          />
+          <MobileNav items={siteConfig.navItems} className="flex lg:hidden" />
           <Button
             asChild
             variant="ghost"
