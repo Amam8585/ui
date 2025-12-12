@@ -10,32 +10,12 @@ export const siteConfig = {
   },
   navItems: [
     {
-      href: "/docs/installation",
+      href: "/docs",
       label: "Docs",
     },
     {
       href: "/docs/components",
       label: "Components",
-    },
-    {
-      href: "/blocks",
-      label: "Blocks",
-    },
-    {
-      href: "/charts/area",
-      label: "Charts",
-    },
-    {
-      href: "/docs/directory",
-      label: "Directory",
-    },
-    {
-      href: "/themes",
-      label: "Themes",
-    },
-    {
-      href: "/colors",
-      label: "Colors",
     },
   ],
 }
